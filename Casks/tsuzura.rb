@@ -1,6 +1,6 @@
 cask "tsuzura" do
-  version "0.3.0"
-  sha256 "2864061b80c96eb04cbc3ce45495b2640d567bd2eb3c5a12c2bcece2cb06065a"
+  version "0.4.0"
+  sha256 "ca9ac65bbde614f9bf303207ab36c552a93a38f666130029ca44db3e2d88d704"
 
   url "https://github.com/tadashi-aikawa/tsuzura/releases/download/v#{version}/TSUZURA-#{version}.zip"
   name "TSUZURA"
