@@ -1,6 +1,6 @@
 cask "jinrai" do
-  version "0.18.1"
-  sha256 "74b9efe35d0cb58f1a22ed39519e9e253494cd2f89902de875510bc7f7707746"
+  version "0.19.0"
+  sha256 "2ae81466f3b11701bd7b855b035b24e95055a42b919c41cdd44749f8396b1dd0"
 
   url "https://github.com/tadashi-aikawa/jinrai/releases/download/v#{version}/JINRAI-#{version}.zip"
   name "JINRAI"
