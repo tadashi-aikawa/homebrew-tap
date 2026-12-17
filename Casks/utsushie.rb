@@ -1,6 +1,6 @@
 cask "utsushie" do
-  version "0.19.0"
-  sha256 "becadd72a2ec7ae608d7e9ef9c38c9439621a7c09dbdcd897f2daf71a59abe02"
+  version "0.20.0"
+  sha256 "aafe964927799d32da24615adf5a12adb10828415d36993153f49d194ae85ca5"
 
   url "https://github.com/tadashi-aikawa/utsushie/releases/download/v#{version}/UTSUSHIE-#{version}.zip"
   name "UTSUSHIE"
