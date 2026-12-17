@@ -1,6 +1,6 @@
 cask "kikigaki" do
-  version "0.28.0"
-  sha256 "5b685ab0b60d74de8435eb00d8e331789edf41579e3057d25bb369a127bcb1ea"
+  version "0.29.0"
+  sha256 "473f070059127696a99e793d88e5a2d6672ea367fdbb999dc6f9f9d1eabf99cd"
 
   url "https://github.com/tadashi-aikawa/kikigaki/releases/download/v#{version}/KIKIGAKI-#{version}.zip"
   name "KIKIGAKI"
